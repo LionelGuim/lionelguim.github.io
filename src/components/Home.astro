@@ -1,0 +1,42 @@
+---
+import p from '../data/profile.json'
+import '../style.css'
+const {en}=Astro.props,i=Number(en),lang=en?'en':'fr',t=(a,b)=>en?b:a
+const url=new URL(en?'/en/':'/',Astro.site)
+const title=p.name+' | '+t('Analyste TI','IT Analyst')+' · Microsoft 365'
+const desc=t('J’accompagne les équipes dans la gestion des identités et la migration des postes vers Intune.','I help teams manage identities and migrate Windows devices to Intune.')
+const nav=['about','skills','experience','projects','articles','contact']
+const labels=t(['À propos','Expertises','Parcours','Projets','Publications','Contact'],['About','Expertise','Experience','Projects','Articles','Contact'])
+const cv='/CV-Lionel-'+lang+'.pdf'
+---
+<!doctype html><html lang={lang}><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{title}</title><meta name="description" content={desc}/><link rel="icon" href="/lg.svg"/><link rel="canonical" href={url}/>
+{['fr','en'].map(l=><link rel="alternate" hreflang={l} href={new URL(l==='fr'?'/':'/en/',Astro.site)}/>)}
+<meta property="og:title" content={title}/><meta property="og:description" content={desc}/><meta property="og:type" content="profile"/><meta property="og:url" content={url}/><meta property="og:image" content={new URL('/portrait.jpg',Astro.site)}/>
+<script type="application/ld+json" set:html={JSON.stringify({'@context':'https://schema.org','@type':'ProfilePage',mainEntity:{'@type':'Person',name:p.name,url:url.href,sameAs:[p.linkedin],knowsAbout:['Microsoft 365','Intune','Microsoft Entra ID']}})}/>
+</head><body>
+<a class="skip" href="#home">{t('Aller au contenu','Skip to content')}</a>
+<header><a href="#home"><strong>L<i>G.</i></strong></a><nav id="menu">{nav.map((n,j)=><a href={'#'+n}>{labels[j]}</a>)}</nav>
+<aside><a href={t('/en/','/')} lang={t('en','fr')}>{t('FR / EN','EN / FR')}</a><button id="theme" aria-label={t('Thème clair','Light theme')}>☼</button><button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu">☰</button></aside></header>
+<main id="home"><div class="hero"><section><small>{t('QUÉBEC','QUEBEC')}, CANADA</small><h1>Lionel<br/>Guimmatsia<i>.</i></h1><h2>{t('Analyste TI','IT Analyst')}</h2><div class="role">{t('Administration systèmes & Cloud Microsoft 365','Systems Administration & Microsoft 365 Cloud')}</div><p>{desc}</p><a href="#projects"><b>{t('Voir mes projets','View projects')}　↗</b></a><a href={cv} download>{t('Mon CV','Résumé')} ↓</a></section><figure><img src="/portrait.jpg" alt={p.name} width="1254" height="1254"/></figure></div>
+<div class="stats">{['7+','650+','600+','95+'].map((v,j)=><article><em>{v}</em>{t(['années en TI','postes · Intune','comptes · Microsoft 365','imprimantes · Printix'],['years in IT','devices · Intune','accounts · Microsoft 365','printers · Printix'])[j]}</article>)}</div>
+<h2 id="projects">{t('Projets en équipe','Team projects')}</h2>
+{p.projects.map((a,j)=><details><summary><i>0{j+1}</i> {a[2+i]}</summary><p>{a[0]} · {a[1]}</p>{[4,6,8].map((k,n)=><div><i>{t(['Enjeu','Ma contribution','Résultat ou périmètre collectif'],['Challenge','My contribution','Team outcome or scope'])[n]}</i><p>{a[k+i]}</p></div>)}</details>)}
+<h2 id="about">{labels[0]}</h2><p>{t("De Douala au Québec, j’ai travaillé sur les systèmes qui permettent aux équipes de se connecter, de collaborer et d’imprimer. Lors d’une migration, je teste les usages quotidiens avec les utilisateurs et je documente les solutions pour les équipes TI. Je souhaite poursuivre ce travail autour des identités et des appareils Microsoft.","From Douala to Québec, I’ve worked on the systems people use to sign in, collaborate and print. During migrations, I test everyday tasks with users and document solutions for IT teams. I want to keep building on this experience in Microsoft identity and device management.")}</p>
+<h2 id="skills">{labels[1]}</h2><div class="grid">{p.skills.map(s=><div><i>{s[i]}</i><p>{s[2]}</p></div>)}</div>
+<h2 id="experience">{labels[2]}</h2>{p.jobs.map((a,j)=><><div class="job"><i>{a[0][i]} · {a[1]}</i><h3>{a[2+i]}</h3><p>{a[4+i]}</p></div>{a[1].startsWith("Bolloré") && p.jobs[j+1]?.[1]!==a[1] && <p class="achievement"><i>{p.employerAchievement[0]}</i> · {p.employerAchievement[1+i]}</p>}</>)}
+
+<h3>{t('Certifications obtenues','Certifications earned')}</h3><p>ITIL 4 Foundation · 2024<br/>Microsoft Azure Fundamentals (AZ-900) · 2022</p>
+<h3>{t('Examen en préparation','Exam in preparation')}</h3><p>MD-102 · Endpoint Administrator</p>
+<h3>{t('Formation','Education')}</h3><p>{t('Master professionnel en système d’information et génie logiciel','Professional master’s degree in information systems and software engineering')} · IUC · 2021<br/>{t('Licence professionnelle en systèmes informatiques et réseaux','Professional bachelor’s degree in computer systems and networks')} · IUGET · 2019</p>
+<h2 id="articles">{labels[4]}</h2>{p.articles.length?p.articles.map(a=><details><summary>{a[lang].title}</summary><p>{a[lang].text}</p></details>):<p>{t('Mes prochains articles sur Intune et Microsoft 365 paraîtront ici.','My forthcoming articles on Intune and Microsoft 365 will appear here.')}</p>}
+<h2 id="contact">Contact</h2><p><a href={p.linkedin}>LinkedIn ↗</a><br/><a href={'mailto:'+p.email}>{p.email}</a><br/><a href="tel:+14383686967">{p.phone}</a></p>
+<a href={cv}><b>{t('Consulter mon CV','View résumé')} ↗</b></a><a href={cv} download>{t('Télécharger','Download')} PDF ↓</a></main>
+<script is:inline>
+const theme=document.querySelector('#theme'),toggle=document.querySelector('#toggle'),menu=document.querySelector('#menu')
+function light(on){document.body.classList.toggle('light',on);theme.textContent=on?'☾':'☼';theme.setAttribute('aria-pressed',String(on))}
+light(localStorage.getItem('light')==='true')
+theme.onclick=()=>{light(!document.body.classList.contains('light'));localStorage.setItem('light',document.body.classList.contains('light'))}
+toggle.onclick=()=>toggle.setAttribute('aria-expanded',String(menu.classList.toggle('open')))
+menu.onclick=()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false')}
+</script></body></html>

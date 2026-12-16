@@ -1,0 +1,162 @@
+{
+  "name": "Lionel Guimmatsia",
+  "email": "lionelguimmatsia20@gmail.com",
+  "phone": "(438) 368-6967",
+  "linkedin": "https://www.linkedin.com/in/lionelguimmatsia/",
+  "jobs": [
+    [
+      [
+        "Septembre 2025 – Présent",
+        "September 2025 – Present"
+      ],
+      "Retraite Québec",
+      "Technicien informatique niveau 2",
+      "Level 2 IT Technician",
+      "J’accompagne les nouveaux utilisateurs, déploie les applications avec SCCM et gère les accès Active Directory. Je résous les incidents Windows et Microsoft 365 suivis dans ServiceNow.",
+      "I onboard users, deploy applications with SCCM, manage Active Directory access and resolve Windows and Microsoft 365 incidents tracked in ServiceNow."
+    ],
+    [
+      [
+        "Février 2025 – Mai 2025",
+        "February 2025 – May 2025"
+      ],
+      "Africa Global Logistics (AGL) Cameroun",
+      "Responsable du Centre de Service IT",
+      "IT Service Desk Manager",
+      "J’ai mis en place les processus et procédures du centre de service et suivi la performance des services TI. J’ai contribué au guide de gestion des services.",
+      "I established service desk processes and procedures, tracked IT service performance and helped develop the service management guide."
+    ],
+    [
+      [
+        "Avril 2023 – Mars 2025",
+        "April 2023 – March 2025"
+      ],
+      "Africa Global Logistics (AGL) Cameroun",
+      "Responsable Opérationnel du Support IT",
+      "IT Support Operations Manager",
+      "J’ai piloté les déploiements au Cameroun avec les équipes qui ont migré plus de 650 postes vers Intune et plus de 95 imprimantes vers Printix. J’ai assuré le suivi après la migration Microsoft 365.",
+      "I led local rollouts in Cameroon with teams that migrated over 650 devices to Intune and over 95 printers to Printix. I provided post-migration support for Microsoft 365."
+    ],
+    [
+      [
+        "Janvier 2022 – Mars 2023",
+        "January 2022 – March 2023"
+      ],
+      "Bolloré Transport & Logistics Cameroun",
+      "IT Support Specialist",
+      "IT Support Specialist",
+      "J’ai piloté la migration locale de plus de 600 comptes entre deux tenants Microsoft 365 sans interruption de service et automatisé des tâches récurrentes avec PowerShell.",
+      "I led the local migration of over 600 accounts between Microsoft 365 tenants without service interruption and automated recurring tasks with PowerShell."
+    ],
+    [
+      [
+        "Juin 2021 – Décembre 2021",
+        "June 2021 – December 2021"
+      ],
+      "Bolloré Transport & Logistics Cameroun",
+      "Superviseur Systèmes et Réseaux",
+      "Systems and Network Supervisor",
+      "J’ai surveillé la disponibilité des serveurs avec Centreon, configuré les alertes SolarWinds et coordonné la résolution des incidents avec les équipes locales et centrales.",
+      "I monitored server availability with Centreon, configured SolarWinds alerts and coordinated incident resolution with local and central teams."
+    ],
+    [
+      [
+        "Mars 2018 – Mai 2021",
+        "March 2018 – May 2021"
+      ],
+      "Jangolo",
+      "Administrateur système junior",
+      "Junior Systems Administrator",
+      "J’ai centralisé les documents dans SharePoint Online, automatisé la création de comptes avec PowerShell et rédigé un guide interne d’administration et de dépannage.",
+      "I centralized documents in SharePoint Online, automated account provisioning with PowerShell and wrote an internal administration and troubleshooting guide."
+    ]
+  ],
+  "skills": [
+    [
+      "Appareils",
+      "Endpoints",
+      "Intune (MDM/MAM), Windows 10/11, SCCM"
+    ],
+    [
+      "Identités et accès",
+      "Identity and access",
+      "Entra ID, Active Directory, MIM, MFA"
+    ],
+    [
+      "Collaboration",
+      "Collaboration",
+      "Exchange Online, Teams, SharePoint Online, OneDrive"
+    ],
+    [
+      "Infrastructure",
+      "Infrastructure",
+      "Windows Server, Azure VM, PowerShell"
+    ],
+    [
+      "Services TI",
+      "IT services",
+      "ITIL, ServiceNow, GLPI, SLA"
+    ],
+    [
+      "Automatisation",
+      "Automation",
+      "Git, GitHub Actions, Bitbucket Pipelines"
+    ]
+  ],
+  "projects": [
+    [
+      "2024 – 2025 · AGL Cameroun",
+      "Intune · Windows 11",
+      "Migration des postes Windows",
+      "Windows device migration",
+      "Dans un programme mené dans plus de 20 pays, l’équipe camerounaise devait passer de Windows 10 à des postes gérés dans le cloud.",
+      "As part of a program spanning over 20 countries, the Cameroon team needed to move from Windows 10 to cloud-managed devices.",
+      "J’ai coordonné la préparation locale, testé les configurations Windows 11 et accompagné les utilisateurs lors du passage à Intune.",
+      "I coordinated local preparations, tested Windows 11 configurations and guided users through the move to Intune.",
+      "L’équipe camerounaise a migré plus de 650 postes sans interruption de service.",
+      "The Cameroon team migrated over 650 devices without service interruption."
+    ],
+    [
+      "2023 · Bolloré Transport & Logistics Cameroun",
+      "Microsoft 365 · Exchange · Outlook",
+      "Transfert des boîtes de messagerie entre tenants",
+      "Cross-tenant mailbox migration",
+      "Après un changement de propriétaire, les équipes devaient préserver les courriels et les archives lors du transfert.",
+      "Following a change in ownership, teams needed to preserve email and archives during the move.",
+      "Chez Bolloré, j’ai piloté le transfert local des boîtes Exchange. Chez AGL, j’ai assuré le suivi et corrigé les profils Outlook qui empêchaient certains utilisateurs de retrouver leurs courriels.",
+      "At Bolloré, I led the local Exchange mailbox migration. At AGL, I followed up and fixed Outlook profiles that prevented some users from accessing their email.",
+      "Plus de 600 comptes transférés sans interruption de service.",
+      "Over 600 accounts transferred without service interruption."
+    ],
+    [
+      "2024 – 2025 · AGL Cameroun",
+      "Printix · PaperCut · Windows Server",
+      "Passage à l’impression infonuagique",
+      "Moving print services to the cloud",
+      "Le passage des serveurs d’impression locaux à Printix exigeait de vérifier la compatibilité du parc dans un programme de plus de 20 pays.",
+      "Moving from local print servers to Printix required compatibility checks as part of a program spanning over 20 countries.",
+      "J’ai piloté le déploiement local, analysé les incompatibilités de pilotes et vérifié l’accès aux imprimantes avec des groupes d’utilisateurs avant de documenter les solutions.",
+      "I led the local rollout, investigated driver compatibility issues, tested printer access with pilot users and documented the solutions.",
+      "Plus de 95 imprimantes migrées au Cameroun.",
+      "Over 95 printers migrated in Cameroon."
+    ],
+    [
+      "2024 – 2025 · AGL Cameroun",
+      "ITSM · ITIL",
+      "Harmonisation des services TI",
+      "Standardizing IT services",
+      "Après le rachat, les équipes devaient harmoniser le traitement des incidents, des demandes et des changements.",
+      "Following the acquisition, teams needed consistent practices for incidents, requests and changes.",
+      "J’ai analysé les procédures, proposé des améliorations et accompagné les techniciens dans leur adoption.",
+      "I reviewed procedures, proposed improvements and coached technicians as they adopted the changes.",
+      "Le guide produit par l’équipe décrit les procédures communes et facilite le suivi des engagements de service (SLA).",
+      "The team’s guide sets out shared procedures and helps track service level agreements (SLAs)."
+    ]
+  ],
+  "articles": [],
+  "employerAchievement": [
+    "Bolloré · 2021 – 2023",
+    "J’ai également assuré le remplacement de plus de 160 terminaux Wyse 3040 par des postes de travail.",
+    "I also oversaw the replacement of over 160 Wyse 3040 thin clients with workstations."
+  ]
+}

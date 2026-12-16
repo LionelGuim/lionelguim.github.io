@@ -1,0 +1,39 @@
+name: Portfolio
+on:
+  pull_request:
+  push:
+  workflow_dispatch:
+    inputs:
+      approved:
+        type: boolean
+        description: Lionel a validé cette version pour publication
+        required: true
+        default: false
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci && npm run build && npm test
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name == 'workflow_dispatch' && inputs.approved
+        with:
+          path: dist
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.approved && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-latest
+    environment: github-pages
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@v4
